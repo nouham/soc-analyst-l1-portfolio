@@ -1,0 +1,4 @@
+asset_name,asset_type,operating_system_or_role,ip_address,domain,notes
+NS-DC01,Server,Windows Server 2022 Domain Controller,10.10.20.10,NORTHSTAR.LOCAL,Destination host recording authentication and share events
+WKST-044,Workstation,Finance workstation,10.10.20.55,NORTHSTAR.LOCAL,Source of observed authentication attempts
+NS-BACKUP01,Server,Authorized backup server,10.10.20.40,NORTHSTAR.LOCAL,Authorized backup server per synthetic inventory

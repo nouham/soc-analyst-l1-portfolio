@@ -1,0 +1,8 @@
+evidence_id,timestamp_utc,event_id,host,account,source_ip,logon_type,authentication_package,status,substatus,logon_id,share_or_object,description,confidence_or_limit
+E-001,2026-11-28T02:14:03Z,4625,NS-DC01,svc-backup,10.10.20.55,3,,,0xC000006D,,"First supplied failed network logon; 12 failures total at 15-second intervals","Raw details supplied for representative failure; individual records not all reproduced"
+E-002,2026-11-28T02:16:48Z,4625,NS-DC01,svc-backup,10.10.20.55,3,,,0xC000006D,,"Last supplied failed network logon; SubStatus 0xC000006A","Incorrect password substatus"
+E-003,2026-11-28T02:17:12Z,4624,NS-DC01,svc-backup,10.10.20.55,3,NTLM,,,,0x7A31F2,,"Successful network logon","Direct event record supplied"
+E-004,2026-11-28T02:18:01Z,5140,NS-DC01,svc-backup,10.10.20.55,,,,,0x7A31F2,\\*\Backup$,"Network share access recorded","Does not prove file read/copy/exfiltration"
+E-005,2026-11-28T02:14:00Z,Context,WKST-044,svc-backup,,,,,,,"BackupStatusCheck","Scheduled task configured every 15 minutes; last recorded execution 02:14 UTC","Task XML, creator, and process action not supplied"
+E-006,,Context,NS-BACKUP01,,,,,,,,,"Authorized backup server","Asset inventory identifies 10.10.20.40 as authorized backup server","Does not alone prove WKST-044 is unauthorized"
+E-007,,Context,Account,svc-backup,,,,,,,,,"Password changed three days earlier","Reported contextual evidence; underlying change record not included"
